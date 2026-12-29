@@ -1,0 +1,39 @@
+Microsoft (R) COFF/PE Dumper Version 14.51.36256.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file stdlib.o
+
+File Type: COFF OBJECT
+
+COFF SYMBOL TABLE
+000 00000000 DEBUG  notype       Filename     | .file
+    main.c
+002 00000000 SECT1  notype ()    External     | new_obj
+    tag index 00000000 size 00000000 lines 00000000 next function 00000000
+004 00000023 SECT1  notype ()    External     | free_obj
+005 00000000 SECT1  notype       Static       | .text
+    Section length   3F, #relocs    2, #linenums    0, checksum        0
+007 00000000 SECT2  notype       Static       | .data
+    Section length    0, #relocs    0, #linenums    0, checksum        0
+009 00000000 SECT3  notype       Static       | .bss
+    Section length    0, #relocs    0, #linenums    0, checksum        0
+00B 00000000 SECT4  notype       Static       | .xdata
+    Section length   18, #relocs    0, #linenums    0, checksum        0
+00D 00000000 SECT5  notype       Static       | .pdata
+    Section length   18, #relocs    6, #linenums    0, checksum        0
+00F 00000000 SECT6  notype       Static       | .rdata$zzz
+    Section length   3F, #relocs    0, #linenums    0, checksum        0
+011 00000000 UNDEF  notype ()    External     | calloc
+012 00000000 UNDEF  notype ()    External     | free
+
+String Table Size = 0x1A bytes
+
+  Summary
+
+           0 .bss
+           0 .data
+          18 .pdata
+          40 .rdata$zzz
+          40 .text
+          18 .xdata
